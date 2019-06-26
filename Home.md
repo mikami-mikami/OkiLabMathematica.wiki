@@ -1,4 +1,4 @@
-# ここの使い方
+# GitHubの使い方
 
 ## [Issuesの使い方](https://github.com/mikami-mikami/OkiLabMathematica/wiki/How-to-use-Issues)
 
