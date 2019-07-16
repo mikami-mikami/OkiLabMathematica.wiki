@@ -6,6 +6,10 @@
 [その翻訳](keijinsonyaban.blogspot.com/2010/10/a-successful-git-branching-model.html)
 を参考に。
 
+分かりやすい図解は
+[図解：git flow](https://www.atmarkit.co.jp/ait/articles/1708/01/news015.html)
+にあります。
+
 以下各ブランチの運用の日本語的要約
 ### master
 一番大事なブランチ。なるべく触らない。とにかく触らない。
