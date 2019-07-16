@@ -1,4 +1,4 @@
-**※※作業はdevelopから作成したfeatureブランチ上で行って下さい！！**
+**※※作業はdevelopの最新コミットから作成したfeatureブランチ上で行って下さい！！**
 
 基本は
 [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
