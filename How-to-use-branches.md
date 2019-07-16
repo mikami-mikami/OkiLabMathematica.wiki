@@ -1,5 +1,7 @@
 **※※作業はdevelopの最新コミットから作成したfeatureブランチ上で行って下さい！！**
 
+# git flow モデルによるブランチ運用
+
 基本は
 [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
 と
