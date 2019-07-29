@@ -14,6 +14,6 @@ GitHub Flowは[git flow](https://github.com/mikami-mikami/OkiLabMathematica/wiki
 
 実際にファイルを編集したりするブランチ。
 
-作業内容が分かるようなブランチ名を付けると良い。
+作業内容が分かるようなブランチ名を付ける。
 
 ここで一通りの作業が終わったら、動作確認をした後で、masterにマージする。
