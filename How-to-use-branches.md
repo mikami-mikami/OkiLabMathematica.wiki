@@ -16,4 +16,4 @@ GitHub Flowは[git flow](https://github.com/mikami-mikami/OkiLabMathematica/wiki
 
 作業内容が分かるようなブランチ名を付ける。
 
-ここで一通りの作業が終わったら、動作確認をした後で、masterにマージする。
+ここで一通りの作業が終わったら、**動作確認をした後で**、masterにマージする。
