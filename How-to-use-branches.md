@@ -17,3 +17,19 @@ GitHub Flowは[git flow](https://github.com/mikami-mikami/OkiLabMathematica/wiki
 作業内容が分かるようなブランチ名を付ける。
 
 ここで一通りの作業が終わったら、**動作確認をした後で**、masterにマージする。
+
+## よって
+
+基本的な作業手順は以下のようになる。
+
+1. masterの更新を確認し、必要ならpullする。
+
+2. 作業内容に合わせた名前のbranchをmasterの最新コミットから作成する。
+
+3. 作業する。（内容は適宜commitしたりpushしたりしておく）
+
+4. 動作確認する。問題があれば修正する。
+
+5. branch上での作業が終了したら、pushしたあとに[Pull requests](../pulls)を作成する。
+
+6. 問題が無ければmasterにmergeして終了。
