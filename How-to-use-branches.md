@@ -2,7 +2,7 @@
 
 そこで説明されているGitHub Flowというモデルに倣っている。
 
-GitHub Flowは[git flow](https://github.com/mikami-mikami/OkiLabMathematica/wiki/git-flow-model)よりも仕組みが簡単・単純で、ブランチは以下の２種類しか使用しない。
+GitHub Flowは[git flow](git-flow-model)よりも仕組みが簡単・単純で、ブランチは以下の２種類しか使用しない。
 
 ## master
 
