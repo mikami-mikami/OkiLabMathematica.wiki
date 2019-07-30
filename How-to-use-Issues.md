@@ -18,6 +18,8 @@ ToDoとかやることリストだと思えば良い。
 
 等が主になると思われる。
 
-[Issues](https://github.com/mikami-mikami/OkiLabMathematica/issues)でNew Issueを押して作成する。
+[Issues](../issues)でNew Issueを押して作成する。
 
-ここで作成したタスクの進捗管理やグループ化等は[Projects](https://github.com/mikami-mikami/OkiLabMathematica/projects)で行う。
+ここで作成したタスクの進捗管理やグループ化等は[Projects](../projects)で行う。
+
+方法については[ここ](How-to-use-projects)を参照。
