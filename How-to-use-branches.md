@@ -4,7 +4,7 @@
 
 GitHub Flowは[git flow](git-flow-model)よりも仕組みが簡単・単純で、ブランチは以下の２種類しか使用しない。
 
-## master
+## master（ブランチ名はmaster）
 
 一番大事なブランチ。
 
@@ -34,6 +34,6 @@ GitHub Flowは[git flow](git-flow-model)よりも仕組みが簡単・単純で�
 
 4. 動作確認する。問題があれば修正する。
 
-5. branch上での作業が終了したら、pushしたあとに[Pull requests](../pulls)を作成する。
+5. branch上での作業が終了したら、pushしたあとに[Pull requests](../pulls)（master <- hoobar）を作成する。
 
-6. 問題が無ければmasterにmergeして終了。
+6. 問題が無ければmasterにmerge。
