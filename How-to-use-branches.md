@@ -12,7 +12,7 @@ GitHub Flowは[git flow](git-flow-model)よりも仕組みが簡単・単純で�
 
 そのため、ここにマージする前に必ず動作確認をしておかなければならない。
 
-## hoobar（ブランチ名hoobarは作業内容）
+## foobar（ブランチ名foobarは作業内容）
 
 実際にファイルを編集したりするブランチ。
 
@@ -34,6 +34,6 @@ GitHub Flowは[git flow](git-flow-model)よりも仕組みが簡単・単純で�
 
 4. 動作確認する。問題があれば修正する。
 
-5. branch上での作業が終了したら、pushしたあとに[Pull requests](../pulls)（master <- hoobar）を作成する。
+5. branch上での作業が終了したら、pushしたあとに[Pull requests](../pulls)（master <- foobar）を作成する。
 
 6. 問題が無ければmasterにmerge。
