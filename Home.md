@@ -1,3 +1,5 @@
+自分用メモ
+
 # GitHubの簡単な使い方
 
 ## [Issuesの使い方](How-to-use-Issues)
