@@ -1,5 +1,6 @@
 [[home]]
 
+* [[How-to-use-GitHub]]
 * [[How-to-use-Issues]]
 * [[How-to-use-Projects]]
 * [[How-to-use-branches]]
