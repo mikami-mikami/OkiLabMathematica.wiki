@@ -1,6 +1,7 @@
 # What's OkiLabMathematica
 
 OkiLabで開発された、Mathematicaの独自initファイル及びpackageファイルの公開バージョン。
+
 GitHubを用いた開発環境構築中。
 
 # 主な内容
@@ -79,22 +80,22 @@ meanSD
 
 ## pakcageについて
 
-<<rescaleShow`           異なるY軸での合成
+<<rescaleShow`           ：異なるY軸での合成
 
-<<zimg`                  zimg関連のQRに関する追加コマンド
+<<zimg`                  ：zimg関連のQRに関する追加コマンド
 
-<<optoFormula`           光学の公式集
+<<optoFormula`           ：光学の公式集
 
-<<optoManipulate`        manipulateを使った光学デモ
+<<optoManipulate`        ：manipulateを使った光学デモ
 
-<<maxwell`               Maxwell方程式を呼び出す
+<<maxwell`               ：Maxwell方程式を呼び出す
 
-<<unitPalette`           単位入りの入力を高速化するパレット
+<<unitPalette`           ：単位入りの入力を高速化するパレット
 
-<<rayTrace2D`            2Dレイトレースプログラム
+<<rayTrace2D`            ：2Dレイトレースプログラム
 
-<<rayTrace3D`            3Dレイトレースプログラム
+<<rayTrace3D`            ：3Dレイトレースプログラム
 
-<<saveWithTimestamp`     タイムスタンプ付きファイル保存
+<<saveWithTimestamp`     ：タイムスタンプ付きファイル保存
 
-どういうコマンドが使えるかは，各ファイルを読み混んだ後に，??\" rayTrace2D`*\" のようにして確認してください．
+どういうコマンドが使えるかは，各ファイルを読み混んだ後に，``??\" rayTrace2D`*\" のようにして確認してください．
