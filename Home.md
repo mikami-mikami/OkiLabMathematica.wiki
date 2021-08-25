@@ -8,49 +8,73 @@ GitHubを用いた開発環境構築中。
 ## init中の関数一覧
 
 removeContext
+
 zimg系
+
 	zimgCompress
 	zimgUncompress
 	zimgTag
 	zimgConvert
 	zimgCompressAuto
+
 stps
+
 LensObject系
+
 	convexLensObject
 	concaveLensObject
 	areaObject
+
 Rules系
+
 	pickRules
 	replaceRules
 	mergeRules
 	removeTrue
 	magnitudeRules
+
 removeUnits
+
 complexArg
+
 besselRules
+
 Profile系
+
 	gaussianProfile
 	LorentzianProfile
+
 Distribution系
+
 	gaussianDistribution
 	lorentzianDistribution
+
 物理定数
+
 	Subscript[\[CurlyEpsilon], m]
 	Subscript[v, p]
+
 photonDensity
+
 opticalIntensity
+
 bandGap系
+
 	bandGapList
 	bandGap
+
 ciestandardluminosity
 
-
 discreteFourier系
+
 	discreteFourier
 	discreteInverseFourier
 	discreteFourierPlot
+
 plotOptions
+
 colors
+
 meanSD
 
 ## pakcageについて
