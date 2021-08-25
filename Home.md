@@ -1,1 +1,3 @@
-ここに簡単な紹介を書きたい
+# What's OkiLabMathematica
+
+OkiLabで開発された、Mathematicaの独自initファイル及びpackageファイルの公開バージョン。
