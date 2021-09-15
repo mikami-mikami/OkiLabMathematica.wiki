@@ -3,6 +3,9 @@
 * [[all-functions]]
 
 
+***
+
+
 * [[How-to-use-GitHub]]
 * [[How-to-use-Issues]]
 * [[How-to-use-Projects]]
