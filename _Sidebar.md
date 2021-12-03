@@ -1,5 +1,7 @@
 [[home]]　このリポジトリについて
 
+***
+
 各ファイルの使い方と内容
 
 * [[all-functions]]
@@ -7,6 +9,8 @@
 * [[How-to-install-packages]]
 
 ***
+
+GitHubの使い方などのメモ
 
 * [[How-to-use-GitHub]]
 * [[How-to-use-Issues]]
