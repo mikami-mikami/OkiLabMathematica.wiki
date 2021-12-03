@@ -1,4 +1,5 @@
 [[home]]
+このリポジトリについて
 
 * [[all-functions]]
 * [[How-to-install-init]]。
