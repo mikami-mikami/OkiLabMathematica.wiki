@@ -1,4 +1,4 @@
-# packageの使い方
+# packageの導入方法
 
 1. Mathematicaを終了する
 1. GitHubからpackageの最新ファイルをデスクトップにダウンロード
