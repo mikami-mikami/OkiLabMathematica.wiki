@@ -1,5 +1,6 @@
-[[home]]
-このリポジトリについて
+[[home]]　このリポジトリについて
+
+各ファイルの使い方と内容
 
 * [[all-functions]]
 * [[How-to-install-init]]。
