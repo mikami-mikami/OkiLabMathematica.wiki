@@ -1,6 +1,8 @@
 [[home]]
 
 * [[all-functions]]
+* [[How-to-install-init]]。
+* [[How-to-install-packages]]
 
 ***
 
